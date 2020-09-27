@@ -1,4 +1,4 @@
-# hw1-helloMVC Report
+# hw1-helloMVC
 
 ## Features
 
